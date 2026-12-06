@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskOrbit</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Task<span>Orbit</span></h1>
+      <button id="theme" aria-label="Toggle theme">🌓</button>
+    </header>
+    <section class="stats" id="stats"></section>
+    <div class="bar"><div id="bar"></div></div>
+    <form id="add" class="add">
+      <input id="title" placeholder="What needs to get done?" maxlength="120" required autofocus>
+      <select id="priority"><option value="low">Low</option><option value="medium" selected>Medium</option><option value="high">High</option></select>
+      <input id="category" placeholder="category" maxlength="30">
+      <input id="due" type="date">
+      <button>Add</button>
+    </form>
+    <div class="filters">
+      <input id="search" placeholder="Search…">
+      <div id="tabs">
+        <button data-s="" class="on">All</button>
+        <button data-s="active">Active</button>
+        <button data-s="done">Done</button>
+      </div>
+      <button id="clear" class="ghost">Clear done</button>
+    </div>
+    <ul id="list"></ul>
+    <p id="empty" hidden>Nothing here. Enjoy the quiet 🚀</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

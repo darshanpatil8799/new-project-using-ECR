@@ -1,0 +1,13 @@
+services:
+  taskorbit:
+    build: .
+    image: taskorbit:local
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+    volumes:
+      - taskorbit-data:/app/data
+    restart: unless-stopped
+volumes:
+  taskorbit-data:
